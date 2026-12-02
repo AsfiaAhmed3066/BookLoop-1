@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Join BookLoop</title>
+        <link rel="icon" href="images/logo.png">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+<body data-page="login">
+    <div id="site-header">
+    </div>
+    <main class="auth-wrap section-wrap">
+        <section class="auth-art">
+            <span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+            <h1>Good things<br>come <em>full circle.</em></h1>
+            <p>One community. A thousand stories. A better way to keep books moving.</p>
+            <img src="images/hero-books.svg" alt="Illustration of books">
+        </section>
+<section class="auth-card">
+    <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-tab="login">
+            Log in
+        </button>
+        <button class="auth-tab" data-auth-tab="register">Create account</button>
+    </div>
+<form id="login-form" class="auth-form">
+    <h2>Welcome back.</h2>
+    <p>Pick up where your last page left off.</p>
+    <label class="form-field">
+        <span>Email address</span>
+        <input type="email" name="email" required placeholder="you@example.com">
+    </label>
+    <label class="form-field">
+        <span>Password</span>
+        <input type="password" name="password" required minlength="6" placeholder="At least 6 characters">
+    </label>
+    <button class="btn btn-primary btn-full" type="submit">
+        Log in 
+        <span>↗</span>
+    </button>
+    <small class="auth-note">Your account is saved only in this browser.</small>
+</form>
+<form id="register-form" class="auth-form hidden">
+    <h2>Make yourself at home.</h2>
+    <p>Create an account and join the loop.</p>
+    <label class="form-field">
+        <span>Your name</span>
+        <input name="name" required maxlength="60" placeholder="What should we call you?">
+    </label>
+    <label class="form-field">
+        <span>Email address</span>
+        <input type="email" name="email" required placeholder="you@example.com">
+    </label>
+    <label class="form-field">
+        <span>Password</span>
+        <input type="password" name="password" required minlength="6" placeholder="At least 6 characters">
+    </label><button class="btn btn-primary btn-full" type="submit">
+        Create account 
+        <span>↗</span>
+    </button>
+    <small class="auth-note">Don't forget your passwork.</small>
+</form>
+</section>
+</main>
+
+<div id="site-footer"></div>
+<div id="toast-region" aria-live="polite"></div>
+
+<script src="js/books.js">
+</script>
+<script src="js/script.js">
+</script>
+
+</body>
+</html>

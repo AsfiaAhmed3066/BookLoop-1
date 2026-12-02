@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Discover affordable pre-loved textbooks, novels and study guides.">
+    <title>Browse books — BookLoop</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+<body data-page="books">
+  <div id="site-header">
+  </div>
+  <main class="section-wrap page-main">
+  <div class="page-intro">
+    <span class="eyebrow">THE BOOKLOOP MARKETPLACE</span>
+    <h1>Find your next <em>chapter.</em></h1>
+    <p>Pre-loved books. Student-friendly prices. More knowledge, less waste.</p>
+  </div>
+  <div class="catalog-layout">
+    <aside class="filter-panel">
+      <div class="filter-head">
+        <b>Filters</b>
+        <button class="link-button" id="clear-filters">Clear all</button>
+      </div>
+    <label class="field-label" for="category-filter">Category</label>
+    <select id="category-filter">
+      <option value="">All categories</option>
+    </select>
+    <label class="field-label" for="condition-filter">Condition</label>
+    <select id="condition-filter">
+      <option value="">Any condition</option>
+      <option>Like New</option>
+      <option>Good</option>
+      <option>Well Used</option>
+    </select>
+    <label class="field-label" for="type-filter">Listing type</label>
+    <select id="type-filter">
+      <option value="">All listings</option>
+      <option>Sale</option>
+      <option>Exchange</option>
+      <option>Donation</option>
+    </select>
+    <label class="field-label" for="price-filter">Maximum price <span id="price-value">₹2,000</span>
+    </label>
+    <input id="price-filter" type="range" min="0" max="2000" step="50" value="2000">
+    <div class="filter-tip">
+      <span>✳</span><p>Every pre-loved book is a small win for your wallet and the planet.</p>
+    </div>
+  </aside>
+  <section class="catalog-results">
+    <div class="catalog-toolbar">
+      <label class="search-box catalog-search">
+        <img src="images/icons/search.svg" alt="">
+        <input id="book-search" type="search" placeholder="Search title, author or subject..." aria-label="Search books">
+      </label>
+      <select id="sort-books" aria-label="Sort books">
+        <option value="recommended">Recommended</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+        <option value="newest">Recently added</option>
+      </select>
+    </div>
+    <div class="results-meta">
+      <span id="results-count">Loading books…</span>
+      <span>All listings from the community</span>
+    </div><div class="book-grid" id="all-books">
+    </div><div class="empty-state hidden" id="empty-books">
+      <img src="images/empty-state.svg" alt="">
+      <h3>No books found</h3>
+      <p>Try adjusting your filters or search for something else.</p>
+      <button class="btn btn-secondary" id="empty-clear">Reset filters</button>
+    </div>
+  </section>
+</div>
+</main>
+<div id="site-footer">
+
+</div>
+<div id="toast-region" aria-live="polite">
+</div>
+<script src="js/books.js">
+
+</script><script src="js/script.js">
+
+</script>
+</body>
+</html>

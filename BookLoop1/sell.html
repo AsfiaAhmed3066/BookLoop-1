@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>List a book - BookLoop</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+<body data-page="sell">
+  <div id="site-header"></div>
+  <main class="section-wrap page-main narrow-page">
+    <div class="page-intro">
+      <span class="eyebrow">
+        PASS IT FORWARD
+      </span>
+      <h1>Give your book a <em>new chapter.</em></h1>
+      <p>Share a little knowledge. Listing takes about two minutes.</p>
+    </div>
+
+<form id="listing-form" class="form-card">
+  <div class="form-section-title">
+    <span>01</span>
+    <div>
+      <h2>Book details</h2>
+      <p>Help another student find exactly what they need.</p>
+    </div>
+  </div>
+
+  <div class="form-grid">
+    <label class="form-field full">
+      <span>Book title *</span>
+      <input name="title" required maxlength="90" placeholder="e.g. Introduction to Algorithms">
+    </label>
+    <label class="form-field">
+      <span>Author *</span>
+      <input name="author" required maxlength="70" placeholder="Author name">
+    </label>
+    <label class="form-field">
+      <span>Category *</span>
+      <select name="category" required>
+        <option value="">Choose category</option>
+        <option>Engineering</option>
+        <option>Medical</option>
+        <option>Business</option>
+        <option>Literature</option>
+        <option>Law</option>
+        <option>School</option>
+        <option>Other</option>
+      </select>
+    </label>
+    <label class="form-field">
+      <span>Edition</span>
+      <input name="edition" maxlength="40" placeholder="e.g. 4th edition">
+    </label>
+    <label class="form-field">
+      <span>Condition *</span>
+      <select name="condition" required>
+        <option value="">Choose condition</option>
+        <option>Like New</option>
+        <option>Good</option>
+        <option>Well Used</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="form-section-title spaced">
+    <span>02</span>
+    <div>
+      <h2>How should it find a new home?</h2>
+      <p>Choose the kind of listing that works for you.</p>
+    </div>
+  </div>
+
+  <div class="choice-grid">
+    <label class="choice-card">
+      <input type="radio" name="type" value="Sale" checked>
+      <span class="choice-symbol">₹</span>
+      <b>Sell</b>
+      <small>Set a fair price</small>
+    </label>
+    <label class="choice-card">
+      <input type="radio" name="type" value="Exchange">
+      <span class="choice-symbol">⇄</span>
+      <b>Exchange</b>
+      <small>Trade for another book</small>
+    </label>
+    <label class="choice-card">
+      <input type="radio" name="type" value="Donation">
+      <span class="choice-symbol">♡</span>
+      <b>Donate</b>
+      <small>Pass it on for free</small>
+    </label>
+  </div>
+
+  <div class="form-grid" id="price-row">
+    <label class="form-field">
+      <span>Price (₹) *</span>
+      <input name="price" type="number" min="1" max="100000" placeholder="e.g. 250">
+    </label>
+    <label class="form-field">
+      <span>Original price (₹)</span>
+      <input name="originalPrice" type="number" min="0" max="100000" placeholder="Optional">
+    </label>
+  </div>
+
+  <label class="form-field full">
+    <span>What should readers know?</span>
+    <textarea name="description" rows="3" maxlength="500" required placeholder="Mention highlights, notes, underlines or anything useful...">
+    </textarea>
+  </label>
+  <div class="form-section-title spaced">
+    <span>03</span>
+    <div>
+      <h2>Add a cover photo</h2>
+      <p>A clear photo helps your listing stand out.</p>
+    </div>
+  </div>
+
+  <label class="upload-zone" for="book-image">
+    <span class="upload-icon">↑</span>
+    <b>Drop an image here or <u>browse files</u></b><small>JPG, PNG or WEBP - Up to 4 MB</small>
+    <input id="book-image" type="file" accept="image/png,image/jpeg,image/webp">
+  </label>
+  
+  <div id="image-preview" class="image-preview hidden"></div>
+
+  <div class="form-section-title spaced">
+    <span>04</span>
+    <div>
+      <h2>Your details</h2>
+      <p>How can an interested reader reach you?</p>
+    </div>
+  </div>
+
+  <div class="form-grid">
+    <label class="form-field">
+      <span>Your name *</span>
+      <input name="seller" required maxlength="60" placeholder="Your name">
+    </label>
+    <label class="form-field">
+      <span>Campus / city</span>
+      <input name="location" maxlength="70" required placeholder="e.g. D-Block, Bennett University">
+    </label>
+    <label class="form-field full">
+      <span>Contact email *</span>
+      <input name="email" type="email" required placeholder="you@example.com">
+    </label>
+  </div>
+
+  <div class="form-submit">
+    <p>By listing, you agree to be respectful and honest about the book's condition.</p>
+    <button class="btn btn-primary" type="submit">
+      Publish listing 
+      <span>↗</span>
+    </button>
+  </div>
+</form>
+
+</main>
+<div id="site-footer">
+</div>
+
+<div id="toast-region" aria-live="polite">
+</div>
+
+<script src="js/books.js">
+</script>
+<script src="js/script.js">
+</script>
+
+</body>
+</html>
